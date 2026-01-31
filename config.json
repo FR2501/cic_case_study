@@ -1,0 +1,12 @@
+{
+    "email": "ENTER YOUR EMAIL",
+
+    "openai_base_url": "ENTER AN OPENAI-COMPATIBLE BASE URL",
+    "openai_api_key": "ENTER YOUR OPENAI-COMPATIBLE API KEY",
+    "openai_models": ["ENTER YOUR MODELS AS COMMA-SEPARATED STRINGS"],
+
+    "attempt_download": "True",
+    "attempt_labeling": "True",
+    "force_regenerate_tei": "False"
+    
+}

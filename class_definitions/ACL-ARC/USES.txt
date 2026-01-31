@@ -1,0 +1,1 @@
+Uses data, methods, etc., from the referenced paper
